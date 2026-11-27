@@ -9,3 +9,4 @@ skills-lock.json
 .claude/
 node_modules/
 .vercel
+.taste-skill/

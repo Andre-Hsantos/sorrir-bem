@@ -1,7 +1,0 @@
-[
-  { "check": "tilt", "target": "svg.cx-map__svg", "reason": "the kit's own fx-map sets street names along the street's line, as every map does; nothing on the page is tilted" },
-  { "check": "copy-headings", "target": "h2#equipe-h", "reason": "the page is in Brazilian Portuguese: 'Equipe', 'Dúvidas frequentes' and the FAQ questions are section nouns the English noun list does not know" },
-  { "check": "no-visual", "target": "section#duvidas", "reason": "sections.md allows an FAQ without a picture, and its neighbours (team photo, street map) both carry one" },
-  { "check": "street-number", "target": "address.visit__address", "reason": "the client gave this address (Av. Ministro Salgado Filho, 1450, Soteco) in her own posts; patients need the door number" },
-  { "check": "phone-number", "target": "div.nav__actions > a.btn.btn--primary", "reason": "the client's own WhatsApp (27) 99991-6453 is published in her Instagram bio and is the booking channel" }
-]
