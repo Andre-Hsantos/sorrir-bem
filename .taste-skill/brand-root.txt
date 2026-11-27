@@ -1,0 +1,12 @@
+:root {
+  --p-bg: #fbf3f0; --p-surface: #f5e6e1; --p-ink: #4a3f3c; --p-muted: #726360;
+  --p-accent: #a0505a; --p-accent-ink: #fbf3f0; --p-action: #a0505a; --p-action-ink: #fbf3f0;
+  --p-inv-bg: #4a3f3c; --p-inv-surface: #554a47; --p-inv-ink: #fbf3f0; --p-inv-muted: #c8bebb;
+  --p-inv-accent: #fbf3f0; --p-inv-accent-ink: #4a3f3c; --p-inv-action: #fbf3f0; --p-inv-action-ink: #4a3f3c;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+  --display-tracking-xl: -0.016em;
+  --ly-scale: 1.12;
+}

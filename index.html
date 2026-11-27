@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sorrir Bem Odontologia: clínica odontológica no Soteco, Vila Velha</title>
+<meta name="description" content="Limpeza, restauração, canal e implante com a Dra. Jéssica Mariante. Atendemos MetLife e Samp Odonto, sempre com hora marcada.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sorrir Bem Odontologia, Vila Velha">
+<meta property="og:description" content="Dra. Jéssica Mariante e equipe, com hora marcada. Planos MetLife e Samp Odonto.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Pinyon+Script&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- barra fina de contato -->
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <ul class="topbar__info">
+      <li><a href="https://wa.me/5527999916453" data-wa="geral" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>(27) 99991-6453</a></li>
+      <li class="topbar__addr"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Av. Ministro Salgado Filho, 1450 · Soteco, Vila Velha</li>
+      <li class="topbar__hours"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Seg a qui, 9h às 18h · Sex, 9h às 17h</li>
+    </ul>
+  </div>
+</div>
+
+<header class="nav" data-nav>
+  <div class="wrap nav__in">
+    <a class="brand" href="#topo" aria-label="Sorrir Bem Odontologia, início">
+      <img src="img/logo-dente.jpg" alt="" width="480" height="430">
+      <span class="brand__name" translate="no"><span class="brand__rose">Sorrir</span> <span class="brand__gold">Bem</span><small>Odontologia</small></span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Principal">
+      <a href="#dra-jessica">Dra. Jéssica</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#clinica">A clínica</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn--primary nav__cta" href="#agendar">Agendar avaliação</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- 1. TOPO: texto à esquerda, Dra. Jéssica à direita sobre o círculo rosa -->
+  <section class="hero" id="topo" aria-labelledby="hero-h">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-h">Seu sorriso bem cuidado, em Vila Velha</h1>
+        <p class="hero__lead">Limpeza, restauração, canal e implante com a Dra. Jéssica Mariante e equipe, no Soteco. Toda consulta com hora marcada.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#agendar">Agendar avaliação</a>
+          <a class="btn btn--outline btn--lg" href="#tratamentos">Ver tratamentos</a>
+          <a class="btn-ig" href="https://www.instagram.com/clinicasorrirbemm" target="_blank" rel="noopener" aria-label="Instagram da Sorrir Bem (abre em nova aba)" title="Instagram da Sorrir Bem"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></a>
+        </div>
+        <ul class="hero__plans" aria-label="Planos aceitos">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>MetLife Odonto</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Samp Odonto</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <span class="hero__circle" aria-hidden="true"></span>
+        <img class="hero__photo" src="img/dra-jessica-hero.jpg" alt="Dra. Jéssica Mariante de blazer vinho, com os braços cruzados" width="1190" height="1588" fetchpriority="high">
+        <div class="hero__badge">
+          <img src="img/logo-dente.jpg" alt="" width="480" height="430">
+          <span><strong>Dra. Jéssica Mariante</strong>Responsável técnica · CRO 8614</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- barra de agendamento: monta a mensagem do WhatsApp com o que a pessoa escolher -->
+  <section class="booking-wrap" id="agendar" aria-labelledby="agendar-h">
+    <div class="wrap">
+      <form class="booking" data-booking novalidate>
+        <h2 id="agendar-h" class="sr-only">Agendar avaliação</h2>
+        <div class="field">
+          <label for="b-nome">Seu nome</label>
+          <input id="b-nome" name="nome" type="text" autocomplete="name" placeholder="Maria Souza" aria-describedby="b-nome-err">
+          <p class="field__err" id="b-nome-err" hidden>Escreva seu nome para a clínica saber quem é.</p>
+        </div>
+        <div class="field">
+          <label for="b-trat">Tratamento</label>
+          <select id="b-trat" name="tratamento">
+            <option>Avaliação</option>
+            <option>Limpeza</option>
+            <option>Restauração</option>
+            <option>Tratamento de canal</option>
+            <option>Implante dentário</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="b-dia">Melhor dia</label>
+          <select id="b-dia" name="dia">
+            <option>Segunda</option><option>Terça</option><option>Quarta</option><option>Quinta</option><option>Sexta</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="b-periodo">Período</label>
+          <select id="b-periodo" name="periodo">
+            <option>Manhã</option><option>Tarde</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="b-plano">Plano</label>
+          <select id="b-plano" name="plano">
+            <option>Particular</option><option>MetLife Odonto</option><option>Samp Odonto</option>
+          </select>
+        </div>
+        <button class="btn btn--primary btn--lg booking__btn" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Agendar no WhatsApp</button>
+        <p class="booking__note">Abre o WhatsApp da clínica com a mensagem pronta. A clínica confirma o horário por lá.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2. DRA. JÉSSICA -->
+  <section class="section" id="dra-jessica" aria-labelledby="jessica-h">
+    <div class="wrap about">
+      <div class="about__media">
+        <img class="about__big" src="img/dra-jessica-tablet.jpg" alt="Dra. Jéssica Mariante sorrindo, de blazer branco" width="1512" height="1467" loading="lazy">
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="seal-path" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#seal-path" textLength="272" lengthAdjust="spacing">CUIDAMOS DO SEU SORRISO · COM CARINHO ·</textPath></text></svg>
+          <img src="img/logo-dente.jpg" alt="" width="480" height="430" loading="lazy">
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="label">Quem cuida de você</p>
+        <h2 id="jessica-h">Dra. Jéssica Mariante</h2>
+        <p class="lead">Cirurgiã-dentista e responsável técnica da Sorrir Bem, a clínica que antes se chamava Sempre Mais Odonto. O nome mudou para mostrar melhor o cuidado que ela e a equipe oferecem a cada paciente.</p>
+        <ul class="checks">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Atendimento com hora marcada, sem fila de espera</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Equipe com profissionais especializados</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tecnologia de ponta do diagnóstico ao tratamento</li>
+        </ul>
+        <blockquote class="quote">
+          <p>“Agradeço imensamente pela confiança e espero continuar fazendo parte da sua história.”</p>
+          <footer><span class="signature">Dra. Jéssica</span><span class="quote__meta">CRO 8614 · Clínica EPAO 1796</span></footer>
+        </blockquote>
+        <a class="btn-ig about__ig" href="https://www.instagram.com/jessicasmariante/" target="_blank" rel="noopener" aria-label="Instagram da Dra. Jéssica (abre em nova aba)" title="Instagram da Dra. Jéssica"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- faixa com os tratamentos passando -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Limpeza</span><span>Restauração</span><span>Tratamento de canal</span><span>Implante dentário</span><span>MetLife Odonto</span><span>Samp Odonto</span>
+      <span>Limpeza</span><span>Restauração</span><span>Tratamento de canal</span><span>Implante dentário</span><span>MetLife Odonto</span><span>Samp Odonto</span>
+    </div>
+  </div>
+
+  <!-- 3. TRATAMENTOS: para acrescentar um, copie um <article class="service"> inteiro -->
+  <section class="section section--soft" id="tratamentos" aria-labelledby="trat-h">
+    <div class="wrap">
+      <div class="head head--row">
+        <div>
+          <p class="label">Tratamentos</p>
+          <h2 id="trat-h">Cuidado completo para o seu sorriso</h2>
+        </div>
+        <p class="head__side">Limpeza, restauração e canal pela MetLife Odonto e pela Samp Odonto. O implante começa com uma avaliação.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+          <h3>Limpeza</h3>
+          <p>Remove o tártaro e a placa e orienta o cuidado em casa, para gengiva e dentes saudáveis.</p>
+          <span class="tag">Pelo plano</span>
+          <a class="service__link" href="https://wa.me/5527999916453" data-wa="limpeza" target="_blank" rel="noopener">Agendar limpeza<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-tooth"/></svg></span>
+          <h3>Restauração</h3>
+          <p>Recupera a forma e a função do dente com cárie ou fratura, para mastigar sem incômodo.</p>
+          <span class="tag">Pelo plano</span>
+          <a class="service__link" href="https://wa.me/5527999916453" data-wa="restauracao" target="_blank" rel="noopener">Agendar restauração<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-root"/></svg></span>
+          <h3>Tratamento de canal</h3>
+          <p>Endodontia: trata a polpa do dente e acaba com a dor, preservando o dente natural.</p>
+          <span class="tag">Pelo plano</span>
+          <a class="service__link" href="https://wa.me/5527999916453" data-wa="canal" target="_blank" rel="noopener">Agendar canal<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-implant"/></svg></span>
+          <h3>Implante dentário</h3>
+          <p>Repõe o dente perdido, devolve a mastigação e preserva o osso, com resultado natural.</p>
+          <span class="tag tag--gold">Com avaliação</span>
+          <a class="service__link" href="https://wa.me/5527999916453" data-wa="implante" target="_blank" rel="noopener">Agendar avaliação<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+      <!-- planos aceitos: para acrescentar um plano, copie um <li class="plans__logo"> -->
+      <div class="plans" id="planos" aria-labelledby="planos-h">
+        <div class="plans__in">
+          <div class="plans__text">
+            <p class="label">Planos odontológicos</p>
+            <h2 id="planos-h">Atendemos o seu plano</h2>
+            <p>Limpeza, restauração e canal pelo plano. Outros procedimentos, como o implante, começam com uma avaliação.</p>
+          </div>
+          <ul class="plans__logos" aria-label="Planos aceitos">
+            <li class="plans__logo"><img src="img/logo-metlife.jpg" alt="MetLife Odonto" width="660" height="201" loading="lazy"></li>
+            <li class="plans__logo"><img src="img/logo-samp.jpg" alt="Samp Odonto" width="480" height="228" loading="lazy"></li>
+          </ul>
+          <ul class="plans__covers" aria-label="Pelo plano">
+            <li><span>Pelo plano</span></li>
+            <li>Limpeza</li><li>Restauração</li><li>Canal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. A CLÍNICA -->
+  <section class="section" id="clinica" aria-labelledby="clinica-h">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="label">A clínica</p>
+        <h2 id="clinica-h">Um espaço pensado para você ficar à vontade</h2>
+      </div>
+      <div class="gallery">
+        <figure class="gallery__item">
+          <img src="img/recepcao-letreiro.jpg" alt="Recepção da Sorrir Bem com o logo dourado e rosa na parede de mármore" width="1080" height="1440" loading="lazy">
+          <figcaption>Recepção</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="img/sala-de-espera.jpg" alt="Sala de espera com poltronas claras, almofadas verdes e lustre de cristal" width="700" height="1080" loading="lazy">
+          <figcaption>Sala de espera</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--team">
+          <img src="img/equipe.jpg" alt="Dra. Jéssica e dois profissionais da equipe, de jaleco azul-marinho" width="1080" height="760" loading="lazy">
+          <figcaption>A equipe</figcaption>
+        </figure>
+        <div class="facts">
+          <div><strong>Hora marcada</strong><span>Sem fila de espera</span></div>
+          <div><strong>2 planos</strong><span>MetLife e Samp Odonto</span></div>
+          <div><strong>Seg a sex</strong><span>A partir das 9h</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. AVALIAÇÕES: textos copiados das avaliações reais do Google. Para acrescentar, copie um <li class="review"> -->
+  <section class="section section--soft" id="avaliacoes" aria-labelledby="aval-h">
+    <div class="wrap">
+      <div class="head head--row">
+        <div>
+          <p class="label">Avaliações</p>
+          <h2 id="aval-h">O que os pacientes dizem</h2>
+        </div>
+        <p class="head__side">Avaliações de pacientes da Dra. Jéssica no Google, publicadas exatamente como foram escritas.</p>
+      </div>
+      <ul class="reviews" data-reviews tabindex="0" aria-label="Avaliações dos pacientes">
+        <li class="review">
+          <svg class="stars" viewBox="0 0 100 18" role="img" aria-label="5 estrelas de 5"><use href="#i-stars"/></svg>
+          <blockquote><p>Atendimento maravilhoso a dentista Jéssica super anteciosa e super profissional,  uso lentes e vim fazer um ajuste com ela, sou novo em Vila velha, podem confiar, super recomendo.</p></blockquote>
+          <footer><span class="review__av" aria-hidden="true">R</span><span><strong>Rafael Mendes</strong><small>Local Guide · 206 avaliações · Google</small></span></footer>
+        </li>
+        <li class="review">
+          <svg class="stars" viewBox="0 0 100 18" role="img" aria-label="5 estrelas de 5"><use href="#i-stars"/></svg>
+          <blockquote><p>Recebi excelente atendimento da Dra Jéssica, muito educada e atenciosa, fiz tratamento de canal, e com a leveza de suas mãos, sem qualquer tipo de dor. Foi um atendimento super profissional e com atenção explicou todo o procedimento.</p></blockquote>
+          <footer><span class="review__av" aria-hidden="true">O</span><span><strong>Orly Valentim</strong><small>1 avaliação · Google</small></span></footer>
+        </li>
+        <li class="review">
+          <svg class="stars" viewBox="0 0 100 18" role="img" aria-label="5 estrelas de 5"><use href="#i-stars"/></svg>
+          <blockquote><p>A Dra. Jéssica Mariante é dentista com especialidade em lentes de resina e estética dental. Atende em Vila Velha (ES) e foi muito profissional e atenciosa, explicando detalhadamente todo o procedimento. O consultório é bem equipado. O valor do tratamento é acessível. Recomendo o tratamento com ela.</p></blockquote>
+          <footer><span class="review__av" aria-hidden="true">R</span><span><strong>Raquel Mariante</strong><small>7 avaliações · Google</small></span></footer>
+        </li>
+        <li class="review">
+          <svg class="stars" viewBox="0 0 100 18" role="img" aria-label="5 estrelas de 5"><use href="#i-stars"/></svg>
+          <blockquote><p>Depois do tratamento de canal com a Dra. Jéssica, não senti mais dor e o atendimento foi totalmente humanizado. Recomendo para quem busca segurança e qualidade. O consultório dela é super confortavel!</p></blockquote>
+          <footer><span class="review__av" aria-hidden="true">T</span><span><strong>Túlio Soares Mariante</strong><small>2 avaliações · Google</small></span></footer>
+        </li>
+        <li class="review">
+          <svg class="stars" viewBox="0 0 100 18" role="img" aria-label="5 estrelas de 5"><use href="#i-stars"/></svg>
+          <blockquote><p>Local agradável e atendimento excelente! A Dra Jéssica Mariante tem uma forma única de atendimento, deixando o paciente seguro e confiante. Recomendo o lugar.</p></blockquote>
+          <footer><span class="review__av" aria-hidden="true">A</span><span><strong>Ana Paula Annaiepo</strong><small>3 avaliações · Google</small></span></footer>
+        </li>
+        <li class="review">
+          <svg class="stars" viewBox="0 0 100 18" role="img" aria-label="5 estrelas de 5"><use href="#i-stars"/></svg>
+          <blockquote><p>Passando p indicar a Dr Jessica,super atenciosa,prestativa,fiz um tratamento de canal cm ela,que me passou mt segurança,fora a tranquilidade durante o atendimento,espaço lindo,climatizado,indico de olhos fechados 💗</p></blockquote>
+          <footer><span class="review__av" aria-hidden="true">K</span><span><strong>Karolaine Batista</strong><small>6 avaliações · Google</small></span></footer>
+        </li>
+      </ul>
+      <div class="car-ctrl">
+        <span class="car-count" data-rev-count aria-live="polite">1 de 6</span>
+        <div class="car-btns">
+          <button type="button" class="car-btn" data-rev="-1" aria-label="Avaliação anterior"><svg width="20" height="20" aria-hidden="true" style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+          <button type="button" class="car-btn" data-rev="1" aria-label="Próxima avaliação"><svg width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. DÚVIDAS -->
+  <section class="section" id="duvidas" aria-labelledby="duvidas-h">
+    <div class="wrap faq">
+      <div class="faq__intro">
+        <p class="label">Dúvidas</p>
+        <h2 id="duvidas-h">Perguntas frequentes</h2>
+        <p class="lead">Não achou sua resposta? Fale com a clínica pelo WhatsApp.</p>
+        <a class="btn btn--outline" href="https://wa.me/5527999916453" data-wa="duvida" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+      </div>
+      <div class="faq__list">
+        <details class="qa" open><summary>Vocês atendem pelo plano?</summary><p>Sim. MetLife Odonto e Samp Odonto, para limpeza, restauração e canal.</p></details>
+        <details class="qa"><summary>Como faço para agendar?</summary><p>Pela barra de agendamento no topo da página ou direto no WhatsApp. Toda consulta é com hora marcada.</p></details>
+        <details class="qa"><summary>Qual o horário de atendimento?</summary><p>Segunda a quinta das 9h às 18h e sexta das 9h às 17h. Sábado e domingo a clínica fecha.</p></details>
+        <details class="qa"><summary>Vocês fazem implante dentário?</summary><p>Sim. O implante começa com uma avaliação para planejar o tratamento.</p></details>
+        <details class="qa"><summary>A Sempre Mais Odonto mudou?</summary><p>Só o nome. Agora é Sorrir Bem Odontologia, com a Dra. Jéssica e a mesma equipe.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CONTATO -->
+  <section class="section" id="contato" aria-labelledby="contato-h">
+    <div class="wrap contact">
+      <div class="contact__card">
+        <p class="label">Contato</p>
+        <h2 id="contato-h">Endereço e horários</h2>
+        <p class="status" data-agora></p>
+        <dl class="info">
+          <div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Endereço</dt><dd>Av. Ministro Salgado Filho, 1450<br>Soteco, Vila Velha/ES</dd></div>
+          <div><dt><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</dt><dd><a href="https://wa.me/5527999916453" data-wa="geral" target="_blank" rel="noopener">(27) 99991-6453</a></dd></div>
+        </dl>
+        <dl class="hours" data-hours>
+          <div data-days="1,2,3,4"><dt>Segunda a quinta</dt><dd>9h às 18h</dd></div>
+          <div data-days="5"><dt>Sexta</dt><dd>9h às 17h</dd></div>
+          <div data-days="6,0"><dt>Sábado e domingo</dt><dd>Fechado</dd></div>
+        </dl>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Ministro+Salgado+Filho,+1450+-+Soteco,+Vila+Velha+-+ES" target="_blank" rel="noopener">Ver como chegar</a>
+          <button class="btn btn--outline" type="button" data-copy="Av. Ministro Salgado Filho, 1450, Soteco, Vila Velha/ES">Copiar endereço</button>
+        </div>
+        <p class="copy-msg" role="status" data-copy-msg></p>
+      </div>
+      <div class="contact__map">
+        <iframe class="gmap" src="https://www.google.com/maps?q=Av.+Ministro+Salgado+Filho,+1450+-+Soteco,+Vila+Velha+-+ES,+Brasil&amp;z=16&amp;output=embed" title="Mapa do Google com a Sorrir Bem na Av. Ministro Salgado Filho, 1450, Soteco, Vila Velha" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- chamada final -->
+  <section class="cta" aria-labelledby="cta-h">
+    <div class="wrap cta__in">
+      <div>
+        <h2 id="cta-h">Agende sua avaliação</h2>
+        <p>Cuidamos do seu sorriso com carinho. A resposta vem pelo WhatsApp no horário de atendimento.</p>
+      </div>
+      <a class="btn btn--light btn--lg" href="#agendar">Agendar avaliação</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand brand--light" href="#topo" aria-label="Sorrir Bem Odontologia, início">
+        <span class="brand__chip"><img src="img/logo-dente.jpg" alt="" width="480" height="430" loading="lazy"></span>
+        <span class="brand__name" translate="no">Sorrir Bem<small>Odontologia</small></span>
+      </a>
+      <p>Cuidamos do seu sorriso com carinho.</p>
+    </div>
+    <div>
+      <h3>Navegação</h3>
+      <ul><li><a href="#dra-jessica">Dra. Jéssica</a></li><li><a href="#tratamentos">Tratamentos</a></li><li><a href="#clinica">A clínica</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <ul><li>Seg a qui, 9h às 18h</li><li>Sexta, 9h às 17h</li><li>Planos MetLife e Samp Odonto</li></ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <ul><li><a href="https://wa.me/5527999916453" data-wa="geral" target="_blank" rel="noopener">(27) 99991-6453</a></li><li>Av. Ministro Salgado Filho, 1450, Soteco</li><li><a href="https://www.instagram.com/clinicasorrirbemm" target="_blank" rel="noopener">@clinicasorrirbemm</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap footer__legal">
+    <span>© 2026 Sorrir Bem Odontologia · EPAO 1796 · RT Dra. Jéssica Mariante, CRO 8614</span>
+      </div>
+</footer>
+
+<!-- celular: o agendar fica à mão -->
+<a class="wa-fab" data-wa="geral" href="https://wa.me/5527999916453" target="_blank" rel="noopener" aria-label="Falar com a clínica no WhatsApp"><svg aria-hidden="true" width="30" height="30"><use href="#i-wa"/></svg></a>
+
+<!-- ícones: WhatsApp e Instagram (Simple Icons); os demais desenhados em traço único -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></symbol>
+  <symbol id="i-stars" viewBox="0 0 100 18"><g fill="currentColor"><path transform="translate(0 0)" d="M9 .6l2.5 5.6 6.1.6-4.6 4.1 1.4 6-5.4-3.2-5.4 3.2 1.4-6L.4 6.8l6.1-.6z"/><path transform="translate(20 0)" d="M9 .6l2.5 5.6 6.1.6-4.6 4.1 1.4 6-5.4-3.2-5.4 3.2 1.4-6L.4 6.8l6.1-.6z"/><path transform="translate(40 0)" d="M9 .6l2.5 5.6 6.1.6-4.6 4.1 1.4 6-5.4-3.2-5.4 3.2 1.4-6L.4 6.8l6.1-.6z"/><path transform="translate(60 0)" d="M9 .6l2.5 5.6 6.1.6-4.6 4.1 1.4 6-5.4-3.2-5.4 3.2 1.4-6L.4 6.8l6.1-.6z"/><path transform="translate(80 0)" d="M9 .6l2.5 5.6 6.1.6-4.6 4.1 1.4 6-5.4-3.2-5.4 3.2 1.4-6L.4 6.8l6.1-.6z"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m7.5 12.3 3 3 6-6.3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M16 7.5c-2.2-1.6-4.3-2.4-6.4-2.2-3.3.3-5 3.3-4.4 7 .4 2.6 1.6 4.4 2.1 7.1.6 3.5 1 7.8 3.4 7.8 2.2 0 2.2-5.6 5.3-5.6s3.1 5.6 5.3 5.6c2.4 0 2.8-4.3 3.4-7.8.5-2.7 1.7-4.5 2.1-7.1.6-3.7-1.1-6.7-4.4-7-2.1-.2-4.2.6-6.4 2.2Z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 9.5c-1.9-1.4-3.7-2-5.5-1.9-2.9.3-4.3 2.9-3.8 6.1.3 2.2 1.4 3.8 1.8 6.1.5 3 .9 6.7 3 6.7 1.9 0 1.9-4.8 4.6-4.8s2.7 4.8 4.6 4.8c2.1 0 2.4-3.7 3-6.7.4-2.3 1.5-3.9 1.8-6.1"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M24 3v6m-3-3h6"/></symbol>
+  <symbol id="i-root" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M16 6.5c-2.2-1.6-4.3-2.4-6.4-2.2-3.3.3-5 3.3-4.4 7 .4 2.6 1.6 4.4 2.1 7.1.6 3.5 1 7.8 3.4 7.8 2.2 0 2.2-5.6 5.3-5.6s3.1 5.6 5.3 5.6c2.4 0 2.8-4.3 3.4-7.8.5-2.7 1.7-4.5 2.1-7.1.6-3.7-1.1-6.7-4.4-7-2.1-.2-4.2.6-6.4 2.2Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M13.2 12.5c0 4 .4 8 .8 11.5M18.8 12.5c0 4-.4 8-.8 11.5"/></symbol>
+  <symbol id="i-implant" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M10 4.5h12c1.7 0 2.6 2 1.6 3.4L22 10.5H10L8.4 7.9C7.4 6.5 8.3 4.5 10 4.5Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M11 13.5h10M11.6 17h8.8M12.2 20.5h7.6M13 24h6M14.5 27.5h3"/></symbol>
+</svg>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

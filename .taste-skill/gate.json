@@ -1,0 +1,536 @@
+{
+ "start": "2026-11-27T00:58:55.225Z",
+ "round": 2,
+ "idle": 0,
+ "errors": 0,
+ "status": "pass",
+ "history": [
+  {
+   "at": "2026-11-27T01:39:52.032Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T01:41:04.876Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:08:27.729Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:08:56.190Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:11:42.835Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:27:32.681Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:42:07.165Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:45:20.813Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:45:34.935Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:48:31.592Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:52:24.822Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:56:38.186Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:56:53.111Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T02:58:24.735Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T03:01:34.472Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T03:07:25.159Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T03:09:49.093Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T03:13:50.259Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T03:16:52.730Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T03:18:30.272Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "clínica odontológica",
+  "primary": "Agendar avaliação",
+  "rounds": 3,
+  "start": "2026-11-27T00:58:55.225Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "64dfa07e39d541a6:d5b24252",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "d4bf3e2c93b39c2a",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "section#duvidas \"Dúvidas frequentes\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#duvidas \"Dúvidas frequentes\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#equipe-h \"Equipe de especialistas. Um profissional\"",
+    "msg": "\"Equipe de especialistas. Um profissional para cada tratament\" names no product, part, place or section (6 headings like it; at most one brand line per page) (and 5 more like it: \"Dúvidas frequentes\", \"Como faço para agendar?\", \"Qual o horário de atendi\", \"Vocês fazem implante den\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#equipe-h \"Equipe de especialistas. Um profissional\""
+    ]
+   },
+   {
+    "check": "tilt",
+    "where": "div.span-6.start-7 > section.cx.cx-map > div.cx-map__ground > svg.cx-map__svg \"Avenida Ministro Salgado FilhoAvenida Mi\"",
+    "msg": "\"Avenida Ministro Salgado Filho\" is set on a curve (an SVG textPath)",
+    "fix": "set it straight",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "tilt"
+    ],
+    "wheres": [
+     "div.span-6.start-7 > section.cx.cx-map > div.cx-map__ground > svg.cx-map__svg \"Avenida Ministro Salgado FilhoAvenida Mi\""
+    ]
+   },
+   {
+    "check": "street-number",
+    "where": "div.wrap.grid > div.span-5.stack-6 > div.stack-4 > address.visit__address \"Av. Ministro Salgado Filho, 1450\"",
+    "msg": "a street with its house number: \"Av. Ministro Salgado Filho, 1450\"; a real door, which the brief does not give",
+    "fix": "print the street and the district only (\"Weserstraße, Berlin-Neukölln\"): no house number, unless the brief gives the address",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "street-number"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-5.stack-6 > div.stack-4 > address.visit__address \"Av. Ministro Salgado Filho, 1450\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/5527999916453?text=Ol%C3%A\"",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/5527999916453?text=Ol%C3%A\"; a visitor can dial it and reach a stranger (and 6 more like it: div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--primary, ul.facts > li:nth-of-type(2) > span > a.link, footer#contact > div.wrap > div.closing__cta.close--type > a.btn.btn--primary, ...)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/5527999916453?text=Ol%C3%A\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#dra-jessica > div.wrap.grid > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#carta > div.wrap > p.mo-wh__text \"Agradeço imensamente pela confiança e es\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Agendar avaliação , no WhatsApp\"",
+    "msg": "\"Agendar avaliação , no WhatsApp\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Agendar avaliação\" does not read word for word the same in the nav or hero and the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--split / section#tratamentos",
+    "msg": "181px between these sections, -42% against the median 311px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"Sorrir Bem\"",
+    "msg": "\"Sorrir Bem\" opens a section headed \"Clínica odontológica em Vila Velha\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(1) \"LimpezaTártaro e placa fora\"",
+    "msg": "\"LimpezaTártaro e placa fora\" opens a section headed \"Tratamentos. Três deles pelo seu plano.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(2) \"RestauraçãoO dente inteiro de novo\"",
+    "msg": "\"RestauraçãoO dente inteiro de novo\" opens a section headed \"Tratamentos. Três deles pelo seu plano.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(3) \"CanalEndodontia sem dor\"",
+    "msg": "\"CanalEndodontia sem dor\" opens a section headed \"Tratamentos. Três deles pelo seu plano.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(1) \"Implante dentárioRepõe o dente perdido\"",
+    "msg": "\"Implante dentárioRepõe o dente perdido\" opens a section headed \"Tratamentos. Três deles pelo seu plano.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(2) \"Planos aceitosMetLife e Samp Odonto\"",
+    "msg": "\"Planos aceitosMetLife e Samp Odonto\" opens a section headed \"Endereço e horários\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3 \"Nome novo, mesmo cuidado A Sempre Mais O\"",
+    "msg": "\"Nome novo, mesmo cuidado A Sempre Mais O\" opens a section headed \"Dra. Jéssica Mariante, à frente da clínica\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav",
+    "msg": "the nav stays on screen with 5 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Pular para o conteúdo\"",
+    "msg": "the first Tab stop is \"Pular para o conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"agendar avaliação, no whatsapp\"",
+    "msg": "\"agendar avaliação, no whatsapp\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 108,
+   "layout": 4
+  }
+ },
+ "open": [],
+ "waived": [
+  {
+   "check": "no-visual",
+   "where": "section#duvidas \"Dúvidas frequentes\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#duvidas \"Dúvidas frequentes\""
+   ],
+   "reason": "sections.md allows an FAQ without a picture, and its neighbours (team photo, street map) both carry one"
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#equipe-h \"Equipe de especialistas. Um profissional\"",
+   "msg": "\"Equipe de especialistas. Um profissional para cada tratament\" names no product, part, place or section (6 headings like it; at most one brand line per page) (and 5 more like it: \"Dúvidas frequentes\", \"Como faço para agendar?\", \"Qual o horário de atendi\", \"Vocês fazem implante den\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#equipe-h \"Equipe de especialistas. Um profissional\""
+   ],
+   "reason": "the page is in Brazilian Portuguese: 'Equipe', 'Dúvidas frequentes' and the FAQ questions are section nouns the English noun list does not know"
+  },
+  {
+   "check": "tilt",
+   "where": "div.span-6.start-7 > section.cx.cx-map > div.cx-map__ground > svg.cx-map__svg \"Avenida Ministro Salgado FilhoAvenida Mi\"",
+   "msg": "\"Avenida Ministro Salgado Filho\" is set on a curve (an SVG textPath)",
+   "fix": "set it straight",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "tilt"
+   ],
+   "wheres": [
+    "div.span-6.start-7 > section.cx.cx-map > div.cx-map__ground > svg.cx-map__svg \"Avenida Ministro Salgado FilhoAvenida Mi\""
+   ],
+   "reason": "the kit's own fx-map sets street names along the street's line, as every map does; nothing on the page is tilted"
+  },
+  {
+   "check": "street-number",
+   "where": "div.wrap.grid > div.span-5.stack-6 > div.stack-4 > address.visit__address \"Av. Ministro Salgado Filho, 1450\"",
+   "msg": "a street with its house number: \"Av. Ministro Salgado Filho, 1450\"; a real door, which the brief does not give",
+   "fix": "print the street and the district only (\"Weserstraße, Berlin-Neukölln\"): no house number, unless the brief gives the address",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "street-number"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-5.stack-6 > div.stack-4 > address.visit__address \"Av. Ministro Salgado Filho, 1450\""
+   ],
+   "reason": "the client gave this address (Av. Ministro Salgado Filho, 1450, Soteco) in her own posts; patients need the door number"
+  },
+  {
+   "check": "phone-number",
+   "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/5527999916453?text=Ol%C3%A\"",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/5527999916453?text=Ol%C3%A\"; a visitor can dial it and reach a stranger (and 6 more like it: div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--primary, ul.facts > li:nth-of-type(2) > span > a.link, footer#contact > div.wrap > div.closing__cta.close--type > a.btn.btn--primary, ...)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/5527999916453?text=Ol%C3%A\""
+   ],
+   "reason": "the client's own WhatsApp (27) 99991-6453 is published in her Instagram bio and is the booking channel"
+  }
+ ],
+ "warnCount": 16,
+ "at": "2026-11-27T01:36:42.787Z"
+}

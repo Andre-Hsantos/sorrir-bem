@@ -1,0 +1,11 @@
+assets/
+shots/
+imagens/
+versoes/
+.impeccable/
+.playwright-cli/
+skills-lock.json
+.agents/
+.claude/
+node_modules/
+.vercel
